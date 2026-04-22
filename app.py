@@ -14,7 +14,6 @@ st.set_page_config(page_title="Alpha Sales Manager", page_icon="🏢", layout="w
 genai.configure(api_key="AIzaSyACccP48cSES2qOVFndH0xoNOFjTbKmGi4")
 # Utilisation de 'gemini-1.5-flash-latest' pour éviter l'erreur 404
 model = genai.GenerativeModel('gemini-3-flash-preview')
-
 # ==========================================
 # 2. FONCTIONS TECHNIQUES (BDD)
 # ==========================================
