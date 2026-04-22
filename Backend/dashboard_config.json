@@ -1,0 +1,1 @@
+{"pinned_query": "SELECT * FROM ventes_mensuelles ORDER BY objectif_mensuel ASC", "ia_model": "inclusionai/ling-2.6-flash:free"}
